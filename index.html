@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LC AGRO | Soil Health & Organic Inputs — Kabirdham, Chhattisgarh</title>
+  <meta name="description" content="LC AGRO (Kawardha, Kabirdham, Chhattisgarh) — Solution-first soil health approach and demand validation for farmers, nurseries, and retailers." />
+  <meta property="og:title" content="LC AGRO — Soil Health & Organic Inputs (Kabirdham, C.G.)" />
+  <meta property="og:description" content="Practical soil health approach, honest ground status, and direct WhatsApp requirement desk." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #f4f3ee;
+      --surface: #ffffff;
+      --surface-alt: #eceae2;
+      --forest: #163f26;
+      --forest-dark: #0e2a19;
+      --terracotta: #b85d19;
+      --terracotta-soft: #fdf3ea;
+      --ink: #171b18;
+      --muted: #525b55;
+      --line: #dcd9ce;
+      --radius: 16px;
+      --shadow-sm: 0 2px 10px rgba(14, 42, 25, 0.05);
+      --shadow-lg: 0 14px 34px rgba(14, 42, 25, 0.09);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    a { text-decoration: none; color: inherit; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+    .ticker {
+      background: var(--forest-dark); color: #e8f3ec;
+      font-size: 0.82rem; font-weight: 600; padding: 8px 16px; text-align: center;
+    }
+    .dot {
+      display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+      background: #34d399; margin-right: 7px; vertical-align: middle;
+    }
+
+    header {
+      position: sticky; top: 0; z-index: 80;
+      background: rgba(244, 243, 238, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 12px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.25rem; color: var(--forest); }
+    .logo small { display: block; font-size: 0.74rem; font-weight: 600; color: var(--muted); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.92rem;
+      cursor: pointer; border: none; transition: 0.2s ease;
+    }
+    .btn-forest { background: var(--forest); color: #fff; }
+    .btn-forest:hover { background: var(--forest-dark); transform: translateY(-1px); }
+    .btn-ghost { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+    .btn-ghost:hover { border-color: var(--forest); color: var(--forest); }
+
+    .hero { padding: 48px 0 32px; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 28px; align-items: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--terracotta-soft); color: var(--terracotta);
+      border: 1px solid #f0d5be; font-size: 0.8rem; font-weight: 700;
+      padding: 6px 12px; border-radius: 999px; margin-bottom: 16px;
+    }
+    .hero h1 { font-size: clamp(1.9rem, 4vw, 2.95rem); line-height: 1.18; letter-spacing: -0.02em; margin-bottom: 16px; }
+    .hero p { color: var(--muted); font-size: 1.03rem; margin-bottom: 24px; max-width: 600px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .hero-panel {
+      background: linear-gradient(160deg, var(--forest) 0%, var(--forest-dark) 100%);
+      color: #fff; border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow-lg);
+    }
+    .hero-panel h3 { font-size: 1.08rem; margin-bottom: 8px; color: #d1fae5; }
+    .hero-panel p { font-size: 0.92rem; color: #cbe3d5; margin-bottom: 18px; }
+    .mini-stat {
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 12px; padding: 12px 14px; margin-bottom: 10px;
+    }
+    .mini-stat strong { display: block; font-size: 0.92rem; color: #fff; }
+    .mini-stat span { font-size: 0.82rem; color: #b7d7c4; }
+
+    .preface-box {
+      background: var(--surface); border: 1px solid var(--line);
+      border-left: 5px solid var(--forest); border-radius: var(--radius);
+      padding: 24px 28px; box-shadow: var(--shadow-sm);
+    }
+    .preface-box h2 { font-size: 1.25rem; color: var(--forest); margin-bottom: 10px; }
+    .preface-box p { color: var(--muted); font-size: 0.98rem; }
+
+    section { padding: 40px 0; }
+    .sec-title { font-size: 1.6rem; letter-spacing: -0.01em; margin-bottom: 6px; }
+    .sec-sub { color: var(--muted); margin-bottom: 24px; max-width: 680px; }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .tab-btn {
+      padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line);
+      background: var(--surface); font-weight: 700; font-size: 0.9rem; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--forest); color: #fff; border-color: var(--forest); }
+    .role-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 28px; box-shadow: var(--shadow-sm);
+    }
+    .role-card h3 { font-size: 1.25rem; color: var(--forest); margin-bottom: 8px; }
+    .role-card > p { color: var(--muted); margin-bottom: 18px; max-width: 720px; }
+    .bullet-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .bullet-list li {
+      background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+      padding: 12px 14px; font-size: 0.9rem; font-weight: 600;
+    }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow-sm);
+    }
+    .shot-box {
+      min-height: 165px; border-radius: 12px; background: var(--surface-alt);
+      border: 1px solid var(--line); display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 18px; font-size: 0.9rem; color: var(--muted); margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .shot-box img { width: 100%; height: 190px; object-fit: cover; border-radius: 10px; }
+    .pill {
+      display: inline-block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em;
+      color: var(--terracotta); background: var(--terracotta-soft);
+      padding: 4px 9px; border-radius: 6px; margin-bottom: 8px;
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 6px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+
+    .planner-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 24px; align-items: start; }
+    .planner-box, .form-box {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow-sm);
+    }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.88rem; font-weight: 700; margin-bottom: 5px; }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: 11px 13px; border-radius: 9px; border: 1px solid var(--line);
+      background: #faf9f6; font-size: 0.94rem; font-family: inherit;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--forest); }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .summary-preview {
+      background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+      padding: 14px; font-size: 0.9rem; color: var(--muted); margin-top: 12px;
+    }
+
+    details {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 12px; padding: 15px 18px; margin-bottom: 10px;
+    }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin-top: 8px; font-size: 0.93rem; color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--line); padding: 32px 0 48px; margin-top: 24px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; }
+
+    @media (max-width: 860px) {
+      .hero-grid, .planner-grid, .row-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="ticker"><span class="dot"></span><span id="tText"></span></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+        <rect width="28" height="28" rx="8" fill="#163f26"/>
+        <path d="M8 18C8 12.5 13 8 20 8C20 15 15.5 20 10 20H8V18Z" fill="#6ee7b7"/>
+        <path d="M8 20L15 13" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <span id="bName">LC AGRO</span>
+        <small id="bTag"></small>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="langBtn" onclick="switchLang()">Hinglish</button>
+      <a href="#inquiry" class="btn btn-forest" id="navCta">Requirement Bhejein</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">LC AGRO • KAWARDHA, KABIRDHAM (C.G.)</div>
+        <h1 id="hTitle"></h1>
+        <p id="hSub"></p>
+        <div class="hero-cta">
+          <a href="#inquiry" class="btn btn-forest">WhatsApp par Baat Karein</a>
+          <a href="#preface" class="btn btn-ghost">Prastavna Padhein</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel">
+        <h3>LC AGRO Ground Charter</h3>
+        <p>Seedhi aur saaf baat—bina kisi banawati daave ke.</p>
+        <div class="mini-stat">
+          <strong>1. Solution Pehle, Product Baad Mein</strong>
+          <span>Fasal, mitti ya dukaan ki asli zaroorat samajhkar aage badhte hain.</span>
+        </div>
+        <div class="mini-stat">
+          <strong>2. Zero Fake Claims</strong>
+          <span>Koi unverified lab report, govt approval ya yield guarantee nahi.</span>
+        </div>
+        <div class="mini-stat">
+          <strong>3. Clear Batch & Logistics Reality</strong>
+          <span>Jo availability aur pickup/supply status hai, wahi saaf bataya jaata hai.</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="preface">
+    <div class="wrap">
+      <div class="preface-box">
+        <h2 id="prefHeading"></h2>
+        <p id="prefBody"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles">
+    <div class="wrap">
+      <h2 class="sec-title">Aap Kis Roop Mein Judna Chahte Hain?</h2>
+      <p class="sec-sub">Apni category chunein aur dekhein hum kis tarah practical soil approach par kaam kar rahe hain.</p>
+      <div class="tabs">
+        <button class="tab-btn active" data-role="farmer" onclick="selectRole('farmer')" id="tabFarmer"></button>
+        <button class="tab-btn" data-role="retailer" onclick="selectRole('retailer')" id="tabRetailer"></button>
+        <button class="tab-btn" data-role="nursery" onclick="selectRole('nursery')" id="tabNursery"></button>
+      </div>
+      <div class="role-card" id="roleCard"></div>
+    </div>
+  </section>
+
+  <section id="proof">
+    <div class="wrap">
+      <h2 class="sec-title">Ground Reality & Field Proof</h2>
+      <p class="sec-sub">Stock ya AI images ke bajay real farm photos aur ground updates yahan dikhte hain.</p>
+      <div class="grid-3" id="proofGrid"></div>
+    </div>
+  </section>
+
+  <section id="inquiry">
+    <div class="wrap">
+      <h2 class="sec-title">Demand & Requirement Planner</h2>
+      <p class="sec-sub">Apni fasal/scale chunein ya seedha form bharein—formatted WhatsApp message tayyar ho jayega.</p>
+
+      <div class="planner-grid">
+        <div class="planner-box">
+          <h3 style="margin-bottom:12px;">Quick Requirement Note Builder</h3>
+          <div class="field">
+            <label for="cropType">Fasal / Category</label>
+            <select id="cropType" onchange="updatePlanner()">
+              <option value="Chana / Dalhan">Chana / Dalhan</option>
+              <option value="Moong / Pulses">Moong / Pulses</option>
+              <option value="Sabzi / Tomato">Sabzi / Tomato</option>
+              <option value="Gehu / Anaaj">Gehu / Anaaj</option>
+              <option value="Beej Bhandar / Shop">Beej Bhandar / Shop</option>
+              <option value="Nursery / Plantation">Nursery / Plantation</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="scaleVal">Acre ya Anumanit Maatra</label>
+            <input type="text" id="scaleVal" value="2 Acre" oninput="updatePlanner()" />
+          </div>
+          <div class="summary-preview" id="plannerOut"></div>
+          <button type="button" class="btn btn-ghost" style="width:100%; margin-top:12px;" onclick="copyToForm()">
+            Is Note Ko Form Mein Daalein ↓
+          </button>
+        </div>
+
+        <div class="form-box">
+          <form id="waForm">
+            <div class="row-2">
+              <div class="field">
+                <label for="fName">Aapka Naam *</label>
+                <input type="text" id="fName" required placeholder="Udaharan: Rajesh Verma" />
+              </div>
+              <div class="field">
+                <label for="fRole">Category *</label>
+                <select id="fRole">
+                  <option value="Kisan (Farmer)">Kisan (Farmer)</option>
+                  <option value="Beej Bhandar / Retailer">Beej Bhandar / Retailer</option>
+                  <option value="Nursery / Plantation">Nursery / Plantation</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label for="fLoc">Gaon / Shahar & Block *</label>
+                <input type="text" id="fLoc" required placeholder="Udaharan: Baiji, Kawardha" />
+              </div>
+              <div class="field">
+                <label for="fScale">Fasal & Acre / Maatra *</label>
+                <input type="text" id="fScale" required placeholder="Udaharan: Chana 2 Acre" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="fMsg">Samasya / Zaroorat</label>
+              <textarea id="fMsg" rows="3" placeholder="Mitti ya fasal ki mukhya baat likhein..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-forest" style="width:100%;">WhatsApp par Bhejein</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="sec-title">Important FAQs</h2>
+      <details>
+        <summary>Kya abhi instant bulk supply aur transport delivery confirm hai?</summary>
+        <p>Nahi, hum abhi demand validation aur batch-based ground work stage mein hain. Availability aur pickup/transport vyavastha aapki location aur quantity ke hisaab se WhatsApp par pehle confirm ki jaati hai.</p>
+      </details>
+      <details>
+        <summary>Kya LC AGRO registered enterprise hai?</summary>
+        <p>Haan, LC AGRO MSME/Udyam (UDYAM-CG-09-0019838) ke tahat Kawardha, Kabirdham (C.G.) mein registered hai. Hum kisi unverified lab report ya government approval ka daava nahi karte.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <div>
+      <strong id="ftName">LC AGRO</strong><br />
+      <span id="ftAddr"></span><br />
+      Udyam: <span id="ftUdyam"></span>
+    </div>
+    <div>
+      <strong>Contact</strong><br />
+      WhatsApp: +<span id="ftPhone"></span><br />
+      <span id="ftHours"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script>
+  let curLang = "hi";
+  let curRole = "farmer";
+  const srcParam = new URLSearchParams(window.location.search).get("src") || "Website";
+
+  function switchLang() {
+    curLang = curLang === "hi" ? "en" : "hi";
+    renderAll();
+  }
+
+  function selectRole(roleKey) {
+    curRole = roleKey;
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.role === roleKey));
+    renderRoleCard();
+  }
+
+  function renderRoleCard() {
+    const r = SITE_CONFIG.roles[curRole];
+    const pts = curLang === "hi" ? r.points_hi : r.points_en;
+    document.getElementById("roleCard").innerHTML = `
+      <h3>${curLang === "hi" ? r.title_hi : r.title_en}</h3>
+      <p>${curLang === "hi" ? r.desc_hi : r.desc_en}</p>
+      <ul class="bullet-list">${pts.map(p => `<li>• ${p}</li>`).join("")}</ul>
+    `;
+  }
+
+  function renderAll() {
+    const c = SITE_CONFIG;
+    const isHi = curLang === "hi";
+    document.getElementById("bName").textContent = c.brand.name;
+    document.getElementById("bTag").textContent = isHi ? c.brand.tagline_hi : c.brand.tagline_en;
+    document.getElementById("tText").textContent = isHi ? c.status.badge_hi : c.status.badge_en;
+    document.getElementById("langBtn").textContent = isHi ? "Hinglish" : "हिंदी";
+
+    document.getElementById("hTitle").textContent = isHi ? c.hero.title_hi : c.hero.title_en;
+    document.getElementById("hSub").textContent = isHi ? c.hero.sub_hi : c.hero.sub_en;
+
+    document.getElementById("prefHeading").textContent = isHi ? c.preface.heading_hi : c.preface.heading_en;
+    document.getElementById("prefBody").textContent = isHi ? c.preface.body_hi : c.preface.body_en;
+
+    document.getElementById("tabFarmer").textContent = isHi ? c.roles.farmer.label_hi : c.roles.farmer.label_en;
+    document.getElementById("tabRetailer").textContent = isHi ? c.roles.retailer.label_hi : c.roles.retailer.label_en;
+    document.getElementById("tabNursery").textContent = isHi ? c.roles.nursery.label_hi : c.roles.nursery.label_en;
+    renderRoleCard();
+
+    const grid = document.getElementById("proofGrid");
+    grid.innerHTML = c.fieldProof.map(item => `
+      <div class="card">
+        <div class="shot-box">
+          ${item.mediaSrc
+            ? `<img src="${item.mediaSrc}" alt="${item.title_en}" loading="lazy"/>`
+            : `<span>${isHi ? item.fallback_hi : item.fallback_en}</span>`}
+        </div>
+        <span class="pill">${isHi ? item.tag_hi : item.tag_en}</span>
+        <h3>${isHi ? item.title_hi : item.title_en}</h3>
+        <p>${isHi ? item.desc_hi : item.desc_en}</p>
+      </div>
+    `).join("");
+
+    document.getElementById("ftName").textContent = c.brand.name;
+    document.getElementById("ftAddr").textContent = isHi ? c.brand.address_hi : c.brand.address_en;
+    document.getElementById("ftUdyam").textContent = c.brand.udyam;
+    document.getElementById("ftPhone").textContent = c.brand.whatsappNumber;
+    document.getElementById("ftHours").textContent = c.brand.hours;
+    updatePlanner();
+  }
+
+  function updatePlanner() {
+    const crop = document.getElementById("cropType").value;
+    const scale = document.getElementById("scaleVal").value.trim() || "—";
+    document.getElementById("plannerOut").textContent =
+      `Selected: ${crop} | Scale: ${scale} — Demand validation & soil requirement discussion.`;
+  }
+
+  function copyToForm() {
+    const crop = document.getElementById("cropType").value;
+    const scale = document.getElementById("scaleVal").value.trim();
+    document.getElementById("fScale").value = `${crop} — ${scale}`;
+    document.getElementById("fMsg").value = `${crop} (${scale}) ke liye soil/organic requirement par baat karni hai.`;
+    document.getElementById("fName").focus();
+  }
+
+  document.getElementById("waForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const phone = SITE_CONFIG.brand.whatsappNumber;
+    const name = document.getElementById("fName").value.trim
